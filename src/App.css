@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202938;
+}
+
+.app-container {
+  min-height: 100vh;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-brand {
+  font-size: 21px;
+  color: #202938 !important;
+}
+
+.brand-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  margin-right: 10px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #ec4899, #8b5cf6);
+  color: white;
+}
+
+.profile-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #e0e7ff;
+  color: #4338ca;
+  font-weight: bold;
+}
+
+.dashboard-container {
+  padding: 35px 40px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.summary-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.summary-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 23px;
+}
+
+.employee-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-header {
+  border-radius: 12px 12px 0 0 !important;
+}
+
+.form-control,
+.form-select {
+  min-height: 42px;
+  border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.15);
+}
+
+.btn {
+  border-radius: 7px;
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+  border-color: #4f46e5;
+}
+
+.btn-primary:hover {
+  background-color: #4338ca;
+  border-color: #4338ca;
+}
+
+.department-badge {
+  display: inline-block;
+  background-color: #eef2ff;
+  color: #4338ca;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.table {
+  white-space: nowrap;
+}
+
+.table th {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 600;
+  padding: 15px 12px;
+}
+
+.table td {
+  font-size: 13px;
+  padding: 15px 12px;
+}
+
+.table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+footer {
+  font-size: 13px;
+}
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+  .dashboard-container {
+    padding: 25px 20px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 576px) {
+
+  .dashboard-container {
+    padding: 20px 12px;
+  }
+
+  .navbar {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  .summary-card .card-body {
+    padding: 18px;
+  }
+
+  .employee-card .card-body {
+    padding: 15px !important;
+  }
+
+  .employee-card .card-header {
+    padding: 15px !important;
+  }
+
+}
