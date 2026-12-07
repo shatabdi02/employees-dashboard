@@ -46,7 +46,14 @@ employee-dashboard/
         ├── EmployeeTable.jsx
         └── AddEmployee.jsx
 ```
-
+## Component Structure
+```text
+src/components/
+ ├── Navbar/ It is used for the smooth navigation in the website
+ ├── SummaryCards/ It is there to get the information of the employees in group
+ ├── EmployeeTable/ This component is used to give structure to the employees data defined in the code.
+ └── AddEmployee/ This component is used for adding new employees to the existing table.
+```
 ##  Installation and Setup
 
 ### 1. Clone the repository
