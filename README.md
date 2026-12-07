@@ -49,10 +49,10 @@ employee-dashboard/
 ## Component Structure
 ```text
 src/components/
- ├── Navbar/ It is used for the smooth navigation in the website
- ├── SummaryCards/ It is there to get the information of the employees in group
- ├── EmployeeTable/ This component is used to give structure to the employees data defined in the code.
- └── AddEmployee/ This component is used for adding new employees to the existing table.
+ ├── Navbar/                         This component is used for the navigation in the website.
+ ├── SummaryCards/                   This component is used to get the information of the employees in a cards format.
+ ├── EmployeeTable/                  This component is used to give structure to the employees data defined in the code.
+ └── AddEmployee/                    This component is used for adding new employees to the existing table.
 ```
 ##  Installation and Setup
 
