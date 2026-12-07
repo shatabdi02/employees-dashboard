@@ -12,6 +12,7 @@ A responsive Employee Management Dashboard built using **ReactJS, JavaScript (ES
 - **Form Validation:** Validates required fields and email format.
 - **Dynamic Summary Cards:** Automatically updates employee statistics when a new employee is added.
 - **Employee Details:** View individual employee information.
+- **Responsive Design:** Supports desktop, tablet, and mobile screens.
 
 ## Tech Stack
 
