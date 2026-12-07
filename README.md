@@ -127,7 +127,7 @@ The application initially includes five sample employees across different depart
 
 This project currently uses local React state and sample employee data. Newly added employees are not persisted after refreshing the browser.
 
-##Application Screenshot
+## Application Screenshot
 <img width="1896" height="955" alt="image" src="https://github.com/user-attachments/assets/1a6f41cc-753b-400b-981a-6f98152c2aaa" />
 
 
