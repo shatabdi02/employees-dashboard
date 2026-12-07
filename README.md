@@ -47,7 +47,7 @@ employee-dashboard/
         └── AddEmployee.jsx
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the repository
 
@@ -127,7 +127,7 @@ The application initially includes five sample employees across different depart
 
 This project currently uses local React state and sample employee data. Newly added employees are not persisted after refreshing the browser.
 
-## 👩‍💻 Author
+## Author
 **Shatabdi Mohanty**
 MCA Graduate | Software Engineering | ReactJS
 ---
